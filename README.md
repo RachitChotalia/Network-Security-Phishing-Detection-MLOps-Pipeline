@@ -112,19 +112,6 @@ Every training run logs the following metrics to MLflow for both **train** and *
 
 ---
 
-## 📈 MLflow Experiment Tracking
-
-All experiments are tracked using **MLflow** integrated with **DagsHub** for collaborative experiment management.
-
-### Tracking Configuration
-
-| Setting | Value |
-|---|---|
-| **Tracking Server** | DagsHub MLflow |
-| **Tracking URI** | `https://dagshub.com/Raiyyanpatel/Network-Security-Phishing-Detection-System.mlflow` |
-| **Experiment Dashboard** | [View on DagsHub →](https://dagshub.com/Raiyyanpatel/Network-Security-Phishing-Detection-System/experiments) |
-| **Model Registry** | DagsHub MLflow Model Registry |
-
 ### What Gets Logged
 
 ```
